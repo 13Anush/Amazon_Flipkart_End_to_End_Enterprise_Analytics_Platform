@@ -1,0 +1,8 @@
+version: 2
+  
+sources:  
+  - name: sales  
+    database: MYDATABASE  
+    schema: ABSSALESVISION360  
+    tables:  
+      - name: sales_transactions 

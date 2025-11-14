@@ -1,0 +1,84 @@
+[0m17:49:42.647776 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017F121C1B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017F121C05D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017F121C1650>]}
+
+
+============================== 17:49:42.652593 | 841a6055-7520-4b9e-a3b7-27d9f9885e1c ==============================
+[0m17:49:42.652593 [info ] [MainThread]: Running with dbt=1.9.0
+[0m17:49:42.653613 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'printer_width': '80', 'no_print': 'None', 'log_format': 'default', 'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\6135532\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m17:49:42.666982 [info ] [MainThread]: dbt version: 1.9.0
+[0m17:49:42.667999 [info ] [MainThread]: python version: 3.11.8
+[0m17:49:42.670038 [info ] [MainThread]: python path: C:\Users\6135532\AppData\Local\Programs\Python\Python311\python.exe
+[0m17:49:42.671454 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m17:49:43.487308 [info ] [MainThread]: Using profiles dir at C:\Users\6135532\.dbt
+[0m17:49:43.488312 [info ] [MainThread]: Using profiles.yml file at C:\Users\6135532\.dbt\profiles.yml
+[0m17:49:43.488312 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\6135532\OneDrive - Thomson Reuters Incorporated\Desktop\FInal Year Project\dbt_project.yml
+[0m17:49:43.489311 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m17:49:43.491218 [debug] [MainThread]: Command `dbt debug` failed at 17:49:43.491218 after 1.12 seconds
+[0m17:49:43.492319 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017F12001E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017F29C65850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017F0B5481D0>]}
+[0m17:49:43.492319 [debug] [MainThread]: Flushing usage events
+[0m17:49:44.709711 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:50:29.903860 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0D2924310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0D292E8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0D292C190>]}
+
+
+============================== 17:50:29.906814 | 06d3842d-a6d4-4a3e-9a1a-bef18c567d89 ==============================
+[0m17:50:29.906814 [info ] [MainThread]: Running with dbt=1.9.0
+[0m17:50:29.907712 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'invocation_command': 'dbt run', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\6135532\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m17:50:29.908724 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\6135532\OneDrive - Thomson Reuters Incorporated\Desktop\FInal Year Project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:50:29.909733 [debug] [MainThread]: Command `dbt run` failed at 17:50:29.909733 after 0.28 seconds
+[0m17:50:29.910803 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0CBD181D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0D292E8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0D292C1D0>]}
+[0m17:50:29.910803 [debug] [MainThread]: Flushing usage events
+[0m17:50:30.020773 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:50:41.300743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A078233CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A078233C10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A078230D90>]}
+
+
+============================== 17:50:41.304729 | ecf190fe-96d8-4cfe-8cd7-5a6dc3416289 ==============================
+[0m17:50:41.304729 [info ] [MainThread]: Running with dbt=1.9.0
+[0m17:50:41.305728 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'no_print': 'None', 'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\6135532\\.dbt', 'invocation_command': 'dbt init', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m17:50:51.304423 [debug] [MainThread]: Starter project path: C:\Users\6135532\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\include\starter_project
+[0m17:50:51.361117 [info ] [MainThread]: 
+Your new dbt project "sales_vision_360" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:50:51.363100 [info ] [MainThread]: Setting up your profile.
+[0m17:52:19.369286 [info ] [MainThread]: Profile sales_vision_360 written to C:\Users\6135532\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:52:19.376301 [debug] [MainThread]: Command `dbt init` succeeded at 17:52:19.375287 after 98.37 seconds
+[0m17:52:19.377300 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0715781D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A07821D9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0716D11D0>]}
+[0m17:52:19.378298 [debug] [MainThread]: Flushing usage events
+[0m17:52:20.614562 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:52:36.181412 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADC5E02550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADC5E008D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADC5E02090>]}
+
+
+============================== 17:52:36.185485 | 2ae1c913-37b4-4f91-8a11-d44896c67fc3 ==============================
+[0m17:52:36.185485 [info ] [MainThread]: Running with dbt=1.9.0
+[0m17:52:36.186458 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'printer_width': '80', 'no_print': 'None', 'profiles_dir': 'C:\\Users\\6135532\\.dbt', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m17:52:36.195972 [info ] [MainThread]: dbt version: 1.9.0
+[0m17:52:36.197476 [info ] [MainThread]: python version: 3.11.8
+[0m17:52:36.198482 [info ] [MainThread]: python path: C:\Users\6135532\AppData\Local\Programs\Python\Python311\python.exe
+[0m17:52:36.199489 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m17:52:36.956226 [info ] [MainThread]: Using profiles dir at C:\Users\6135532\.dbt
+[0m17:52:36.957226 [info ] [MainThread]: Using profiles.yml file at C:\Users\6135532\.dbt\profiles.yml
+[0m17:52:36.957226 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\6135532\OneDrive - Thomson Reuters Incorporated\Desktop\FInal Year Project\dbt_project.yml
+[0m17:52:36.958424 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m17:52:36.959470 [debug] [MainThread]: Command `dbt debug` failed at 17:52:36.959470 after 1.06 seconds
+[0m17:52:36.960521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADBF2181D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADC5DF6C10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ADC5DF53D0>]}
+[0m17:52:36.960521 [debug] [MainThread]: Flushing usage events
+[0m17:52:37.073128 [debug] [MainThread]: An error was encountered while trying to flush usage events
