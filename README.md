@@ -1,4 +1,4 @@
-# Sales Vision 360
+# Amazon & Flipkart End to End Enterprise Analytics Platform
 
 ## Table of Contents
 
@@ -21,13 +21,13 @@
 
 ## 1. Introduction
 
-Welcome to **Sales Vision 360**, an end-to-end data analytics solution designed to provide comprehensive insights into sales performance. This project integrates various technologies to create a robust data pipeline, from raw data acquisition to advanced analytics and interactive visualization. The primary goal is to empower businesses with data-driven decision-making capabilities for sales forecasting and customer segmentation.
+Welcome to **Amazon & Flipkart End to End Enterprise Analytics Platform**, an end-to-end data analytics solution designed to provide comprehensive insights into sales performance. This project integrates various technologies to create a robust data pipeline, from raw data acquisition to advanced analytics and interactive visualization. The primary goal is to empower businesses with data-driven decision-making capabilities for sales forecasting and customer segmentation.
 
-Sales Vision 360 automates the entire process, ensuring data quality, consistency, and accessibility, ultimately transforming raw sales data into actionable business intelligence.
+Amazon & Flipkart End to End Enterprise Analytics Platform automates the entire process, ensuring data quality, consistency, and accessibility, ultimately transforming raw sales data into actionable business intelligence.
 
 ## 2. High-Level Architecture
 
-The Sales Vision 360 architecture is designed for scalability and maintainability, leveraging cloud-native services and modern data stack tools. The pipeline orchestrates data flow from external sources, through a centralized data warehouse, into transformed models, and finally into analytical and visualization layers.
+The Amazon & Flipkart End to End Enterprise Analytics Platform architecture is designed for scalability and maintainability, leveraging cloud-native services and modern data stack tools. The pipeline orchestrates data flow from external sources, through a centralized data warehouse, into transformed models, and finally into analytical and visualization layers.
 
 ```mermaid
 graph TD
@@ -128,7 +128,7 @@ The project repository is organized as follows:
 
 ```mermaid
 graph TD  
-    A[Sales Vision 360 Project] --> B[Data Layer]  
+    A[Amazon & Flipkart End to End Enterprise Analytics Platform] --> B[Data Layer]  
     A --> C[Transformation Layer]  
     A --> D[ML & Analytics Layer]  
     A --> E[Visualization Layer]  
