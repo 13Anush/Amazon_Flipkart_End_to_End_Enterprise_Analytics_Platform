@@ -218,9 +218,9 @@ When running dbt, you might encounter errors. Here are common issues and how to 
         GRANT OWNERSHIP ON ALL TABLES IN SCHEMA ABSSALESVISION360 TO ROLE SALES_360 COPY GRANTS;
         GRANT OWNERSHIP ON ALL VIEWS IN SCHEMA ABSSALESVISION360 TO ROLE SALES_360 COPY GRANTS;
         -- If SALES_360 is not the default role for your dbt user, ensure it's set as the default or specified in profiles.yml
-        ALTER USER Bhaumik16 SET DEFAULT_ROLE = SALES_360;
+        ALTER USER ________ SET DEFAULT_ROLE = SALES_360;
         ```
-        Replace `MYDATABASE`, `ABSSALESVISION360`, `SALES_360`, and `Bhaumik16` with your actual database, schema, role, and username if they differ.
+        Replace `MYDATABASE`, `ABSSALESVISION360`, `SALES_360`, and `__________` with your actual database, schema, role, and username if they differ.
     *   **Reference**: Consult the Snowflake documentation on access control for more details.
 
 *   **`Runtime Error: No dbt_project.yml found at expected path ...`**

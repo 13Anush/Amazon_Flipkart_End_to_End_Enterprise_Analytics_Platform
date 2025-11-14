@@ -126,53 +126,48 @@ The final stage presents the insights through interactive dashboards.
 
 The project repository is organized as follows:
 
-```
-.
-├── .gitignore                     # Git ignore file
-├── Sales vision 360 dashboard.pbix  # Power BI dashboard file
-├── csv_download.py                # Python script to download data from Snowflake
-├── data/                          # Directory for raw and processed CSV data
-│   ├── products_catalog.csv       # Scraped product catalog
-│   ├── sales_raw.txt              # Raw scraped data (JSONL)
-│   └── sales_transactions.csv     # Synthetic sales transactions
-├── modeling/                      # Machine Learning pipelines and EDA scripts
-│   ├── churn_eda_diagnostic.py    # Churn EDA script
-│   ├── dashboard_app.py           # Streamlit dashboard application
-│   ├── ml_pipelines_all.py        # Main ML pipeline for forecasting and segmentation
-│   └── outputs/                   # Output directory for ML models, results, and plots
-│       ├── customer_segments.csv  # Customer segmentation results
-│       ├── forecast_plot.png      # Visualization of sales forecast
-│       ├── forecast_results.csv   # Sales forecasting results
-│       ├── performance_summary.csv # Summary of ML pipeline performance
-│       ├── segmentation_plot.png  # Visualization of customer segments
-│       ├── models/                # Directory for saved ML models (joblib)
-│           ├── forecast_model.joblib
-│           └── segmentation_model.joblib
-├── sales_vision_360/              # dbt project for data transformation
-│   ├── analyses/                  # dbt analysis files
-│   ├── dbt_project.yml            # dbt project configuration
-│   ├── logs/                      # dbt execution logs
-│   ├── macros/                    # dbt macros
-│   ├── models/                    # dbt data models
-│   │   ├── dimensions/            # Dimension models
-│   │   │   ├── customer_dim.sql
-│   │   │   ├── marketing_engagement_dim.sql
-│   │   │   ├── metadata.sql
-│   │   │   ├── order_dim.sql
-│   │   │   ├── product_dim.sql
-│   │   │   └── shipping_fulfillment_dim.sql
-│   │   ├── fact/                  # Fact models
-│   │   │   └── financial_fact.sql
-│   │   ├── sales_transactions_transform.sql # Core transformation model
-│   │   └── source/                # Source definitions
-│   │       └── sources.yml
-│   ├── README.md                  # dbt project specific README
-│   ├── seeds/                     # dbt seed files
-│   ├── snapshots/                 # dbt snapshot files
-│   └── target/                    # dbt compilation and run artifacts
-├── snowflake_connector.py         # Python script for uploading data to Snowflake
-├── snowflake_credits_checker.py   # Python script to check Snowflake connection
-└── README.md                      # This README file
+```mermaid
+graph TD  
+    A[Sales Vision 360 Project] --> B[Data Layer]  
+    A --> C[Transformation Layer]  
+    A --> D[ML & Analytics Layer]  
+    A --> E[Visualization Layer]  
+    A --> F[Infrastructure]
+      
+    B --> B1[data/]  
+    B1 --> B2[products_catalog.csv]  
+    B1 --> B3[sales_raw.txt]  
+    B1 --> B4[sales_transactions.csv]
+      
+    C --> C1[sales_vision_360/ - dbt]  
+    C1 --> C2[dimensions/]  
+    C1 --> C3[fact/]  
+    C1 --> C4[sales_transactions_transform.sql]  
+    C2 --> C5[customer_dim.sql]  
+    C2 --> C6[product_dim.sql]  
+    C2 --> C7[order_dim.sql]  
+    C3 --> C8[financial_fact.sql]
+      
+    D --> D1[modeling/]  
+    D1 --> D2[ml_pipelines_all.py]  
+    D1 --> D3[churn_eda_diagnostic.py]  
+    D1 --> D4[dashboard_app.py]  
+    D1 --> D5[outputs/]  
+    D5 --> D6[Models & Results]
+      
+    E --> E1[Sales vision 360 dashboard.pbix]  
+    E --> E2[Streamlit Dashboard]
+      
+    F --> F1[csv_download.py]  
+    F --> F2[snowflake_connector.py]  
+    F --> F3[snowflake_credits_checker.py]
+      
+    style A fill:#e1f5ff  
+    style B fill:#fff4e1  
+    style C fill:#e8f5e9  
+    style D fill:#f3e5f5  
+    style E fill:#fce4ec  
+    style F fill:#f5f5f5  
 ```
 
 ## 5. Getting Started

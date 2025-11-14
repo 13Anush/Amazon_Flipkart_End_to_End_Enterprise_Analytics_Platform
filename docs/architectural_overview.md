@@ -111,55 +111,55 @@ The Sales Vision 360 architecture is designed as a modular pipeline, ensuring sc
 ## 4. Data Flow Diagram
 
 ```mermaid
-graph TD
-    subgraph Data Sources
-        A[External E-commerce Websites]
+graph TD  
+    subgraph Data_Sources  
+        A[External E-commerce Websites]  
     end
-
-    subgraph Data Acquisition & Staging
-        B[Web Scraper: sales_pipeline_scrapper.py]
-        C(Local CSV Files: products_catalog.csv, sales_transactions.csv)
-        D[Snowflake Ingestion: snowflake_connector.py]
+  
+    subgraph Data_Acquisition_and_Staging  
+        B[Web Scraper: sales_pipeline_scrapper.py]  
+        C(Local CSV Files: products_catalog.csv, sales_transactions.csv)  
+        D[Snowflake Ingestion: snowflake_connector.py]  
     end
-
-    subgraph Cloud Data Warehouse (Snowflake)
-        E[Raw Layer: sales_transactions]
-        F[dbt Project: sales_vision_360]
-        G[Staging/Transformed Layer: SALES_TRANS]
-        H[Dimension Models: customer_dim, marketing_engagement_dim, metadata, order_dim, product_dim, shipping_fulfillment_dim]
-        I[Fact Model: financial_fact]
+  
+    subgraph Cloud_Data_Warehouse_Snowflake  
+        E[Raw Layer: sales_transactions]  
+        F[dbt Project: sales_vision_360]  
+        G[Staging/Transformed Layer: SALES_TRANS]  
+        H[Dimension Models: customer_dim, marketing_engagement_dim, metadata, order_dim, product_dim, shipping_fulfillment_dim]  
+        I[Fact Model: financial_fact]  
     end
-
-    subgraph Machine Learning
-        J[Data Download for ML: csv_download.py]
-        K(Local ML Data: SALES_TRANS.csv)
-        L[ML Pipelines: ml_pipelines_all.py]
-        M[EDA Diagnostics: churn_eda_diagnostic.py]
-        N(ML Results: forecast_results.csv, customer_segments.csv, performance_summary.csv, plots)
+  
+    subgraph Machine_Learning  
+        J[Data Download for ML: csv_download.py]  
+        K(Local ML Data: SALES_TRANS.csv)  
+        L[ML Pipelines: ml_pipelines_all.py]  
+        M[EDA Diagnostics: churn_eda_diagnostic.py]  
+        N(ML Results: forecast_results.csv, customer_segments.csv, performance_summary.csv, plots)  
     end
-
-    subgraph Visualization & Reporting
-        O[Streamlit Dashboard: dashboard_app.py]
-        P[Power BI Dashboard: Sales vision 360 dashboard.pbix]
+  
+    subgraph Visualization_and_Reporting  
+        O[Streamlit Dashboard: dashboard_app.py]  
+        P[Power BI Dashboard: Sales vision 360 dashboard.pbix]  
     end
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F -- Transforms Raw Data --> G
-    F -- Builds Dimensions --> H
-    F -- Builds Fact --> I
-    G --> J
-    J --> K
-    K --> L
-    K --> M
-    L --> N
-    M -- Outputs --> N
-    N --> O
-    I --> P
-    H --> P
+  
+    A --> B  
+    B --> C  
+    C --> D  
+    D --> E  
+    E --> F  
+    F -->|Transforms Raw Data| G  
+    F -->|Builds Dimensions| H  
+    F -->|Builds Fact| I  
+    G --> J  
+    J --> K  
+    K --> L  
+    K --> M  
+    L --> N  
+    M -->|Outputs| N  
+    N --> O  
+    I --> P  
+    H --> P  
 ```
 
 ## 5. Glossary of Terms

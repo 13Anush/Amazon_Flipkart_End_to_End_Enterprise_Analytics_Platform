@@ -122,12 +122,12 @@ This pipeline transforms raw sales data into customer-level behavioral features,
 **Pipeline Flow:**
 
 ```mermaid
-graph TD
-    A[Raw Sales Transactions: SALES_TRANS.csv] --> B{Feature Engineering: Recency, Frequency, Monetary};
-    B --> C[Feature Scaling: StandardScaler];
-    C --> D[Clustering: KMeans (Optimal K via Silhouette Score)];
-    D --> E[Cluster Profiling & Labeling];
-    E --> F[Output: Customer Segments CSV & Plot];
+graph TD  
+    A[Raw Sales Transactions: SALES_TRANS.csv] --> B{Feature Engineering: Recency, Frequency, Monetary}  
+    B --> C[Feature Scaling: StandardScaler]  
+    C --> D[Clustering: KMeans - Optimal K via Silhouette Score]  
+    D --> E[Cluster Profiling & Labeling]  
+    E --> F[Output: Customer Segments CSV & Plot]  
 ```
 
 ### 3.2 Feature Engineering (RFM-like)
