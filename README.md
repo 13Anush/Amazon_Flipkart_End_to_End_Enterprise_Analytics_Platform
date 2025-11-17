@@ -230,12 +230,12 @@ Before you begin, ensure you have the following installed and configured:
 
 For more in-depth information on specific aspects of the project, please refer to the following documents:
 
-*   [Architectural Overview](docs/ARCHITECTURE.md): Detailed explanation of the system architecture and design principles.
+*   [Architectural Overview](docs/architectural_overview.md): Detailed explanation of the system architecture and design principles.
 *   [Data Ingestion & Snowflake Setup](docs/DATA_INGESTION.md): Guide on setting up Snowflake and ingesting raw data.
-*   [dbt Data Transformation Guide](docs/DBT_GUIDE.md): Comprehensive guide to the dbt project, models, and transformations.
-*   [ML Pipelines (Forecasting & Segmentation)](docs/ML_PIPELINES.md): Details on the machine learning models, feature engineering, and performance.
-*   [Dashboards & Visualization](docs/DASHBOARDS.md): Information on interacting with the Streamlit and Power BI dashboards.
-*   [Detailed Setup Guide](docs/SETUP.md): Step-by-step instructions for environment setup, dependency installation, and running the entire pipeline.
+*   [dbt Data Transformation Guide](docs/dbt_guide.md): Comprehensive guide to the dbt project, models, and transformations.
+*   [ML Pipelines (Forecasting & Segmentation)](docs/ml_pipelines.md): Details on the machine learning models, feature engineering, and performance.
+*   [Dashboards & Visualization](docs/dashboards.md): Information on interacting with the Streamlit and Power BI dashboards.
+*   [Detailed Setup Guide](docs/setup_guide.md): Step-by-step instructions for environment setup, dependency installation, and running the entire pipeline.
 
 ## 7. Glossary
 
